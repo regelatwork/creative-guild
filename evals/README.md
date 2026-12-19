@@ -26,3 +26,13 @@ Inspect transcripts and traces locally:
 - **Sprint (`4×2`)** regressed on `naming_sprint` (4.2/10 vs. 6.2/10 baseline) because dropping Round 2 cross-domain grounding let 4 experts amplify literary jargon during peer raiding.
 - **Full Salon (`8×3`)** showed diminishing returns on text-only tasks (+23–42% more calls than `6×3` for identical 8.2/10 scores), confirming `8×3` should be reserved for flagship **multimodal/visual** work with an independent Explainer.
 - **Scorer takeaway:** Single-sample 1–10 rubric scoring saturated at `8.2/10` across all 4 `arch_standard` conditions; add swapped-order blind pairwise judging for high-resolution A/B discrimination.
+
+## Model-Tier Mixing Guidance (Keeping Evals Sharp & Near-\$0)
+
+You do **not** need to run the entire multi-agent Guild on an expensive frontier model just to catch regressions:
+
+| Role | Recommended Model Tier | Cost | Why |
+| :--- | :--- | :---: | :--- |
+| **Daily Protocol Canary** *(Sprint/Standard generation)* | Local 12B–32B (`gemma-4-12b-it`) | **\$0** | Stricter stress-test for prompt clarity, format compliance, QC retries, and anti-cliché discipline. |
+| **Blind Pairwise / Rubric Judge** *(scoring winners)* | Frontier model (e.g., Gemini Pro / Flash) | **< \$0.01** *(2–4 calls)* | Eliminates small-model rubric saturation (e.g., 12B scoring all 4 architectures `8.2/10`) and catches subtle craft/originality gaps. |
+| **Release-Gate Full Salon A/B** *(major `SKILL.md` upgrades)* | Frontier model end-to-end | **~\$1–\$3** *(rare)* | Validates multimodal/visual craft and 8-way persona separation before shipping major changes. |

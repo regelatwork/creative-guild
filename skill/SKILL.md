@@ -29,7 +29,7 @@ Before spawning agents, declare **two things** with the user (or infer cleanly f
 ### 1. Guild Size Preset
 | Preset | Roster | Public Rounds | Best For |
 | :--- | :---: | :---: | :--- |
-| **Sprint** | 4 experts | 2 *(Blind → Raid)* | Fast naming, headlines, micro-copy, quick concepts. |
+| **Sprint** | 4 experts | 2 *(Blind → Grounded Raid)* | Fast naming, headlines, micro-copy, quick concepts. |
 | **Standard** | 6 experts | 3 *(Blind → Forage → Raid)* | UI layouts, essays, visual concepts, architectures. |
 | **Full Salon** | 8 experts | 3 *(Blind → Forage → Raid + Explainer)* | Flagship visual identity, app icons, key creative milestones. |
 
@@ -73,12 +73,14 @@ Define `N` persistent `guild-designer` subagents (`E1`..`EN`) with **genuinely o
 4. **Create R2 + 1-Retry Private QC Gate** → run **Reality-Check Stress Test** → compile **Round 2 Gallery**.
 5. **Optional Lightweight Human Pulse Check:** Optionally show the user the R2 Gallery for a 1-line gut check (*"keep wide open"* or *"lean figurative + geometric, drop busy scenes"*). Skip if the user prefers full surprise until the vote.
 
-### Round 3 — Anti-Collapse Raid & Forge
-1. **Anti-Bandwagon Guardrail (Mandatory):** Before sending R3 prompts, the Coordinator publishes a **2-line R2 Cluster Summary** noting any over-crowded palette, trope, or structural lane (e.g., *"7/8 R2 entries used dark navy; E7's bright amber popped—do NOT all stampede onto identical amber grounds"*).
-2. **Raid Rules:** Every expert inspects R1 + R2 galleries and must:
+### Round 3 — Anti-Collapse Raid & Forge *(or Round 2 Grounded Raid in Sprint)*
+1. **Anti-Bandwagon Guardrail (Mandatory):** Before sending the Raid prompt, the Coordinator publishes a **2-line Cluster Summary** noting any over-crowded palette, trope, or obvious R1 cliché (e.g., *"7/8 R2 entries used dark navy; do NOT all stampede onto identical amber grounds"* or *"ban the #1 obvious R1 cliché name"*).
+2. **Sprint Grounding Rule (2-Round Preset Only):** Because Sprint skips a dedicated Forage round, Sprint's Round 2 MUST pair the Raid with a **1-line cross-domain craft grounding nudge** (concrete physical craft/metaphor outside tech) so peers don't amplify abstract jargon.
+3. **Raid Rules:** Every expert inspects prior galleries and must:
    - Name **one specific structural/compositional move to steal** from a rival (prefer mechanics, contrast polarity, or framing over copying identical surface hues).
    - Name **one real flaw** in their own earlier entry exposed by the stress test.
    - Translate that stolen move **ruthlessly into their own craft manifesto**—zero meeting in the middle.
+   - **Self-Contained Output Rule:** Final deliverables must read cleanly to an external audience—*never* leak internal Guild meta-references (e.g., *"fixing E2's flaw"* or *"in Round 2"*).
 3. **Create R3 + 1-Retry Private QC Gate** → run **Reality-Check Stress Test** → compile **Round 3 Gallery**.
 
 ---

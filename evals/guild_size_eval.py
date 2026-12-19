@@ -154,12 +154,19 @@ def creative_guild_runner() -> Solver:
         if n_rounds >= 2:
             prev = round_history[-1]
             gallery_prev = "\n".join(f"[{eid}] {txt}" for eid, txt in prev.items())
+            sprint_grounding = (
+                "SPRINT GROUNDING RULE: Anchor your revision in ONE concrete physical non-tech craft metaphor "
+                "(bookbinding, printmaking, clockwork, woodworking, cartography) and ban any tired R1 tropes or flowery abstractions.\n"
+                if n_rounds == 2
+                else ""
+            )
             r_final: dict[str, str] = {}
             for exp in roster:
                 sys_p = f"You are {exp['id']} ({exp['role']}). Craft Manifesto: {exp['manifesto']}"
                 usr_p = (
-                    f"FINAL ROUND (Anti-Collapse Raid & Forge):\n"
+                    f"FINAL ROUND (Anti-Collapse {'Grounded ' if n_rounds == 2 else ''}Raid & Forge):\n"
                     f"Previous gallery:\n{gallery_prev}\n\n"
+                    f"{sprint_grounding}"
                     f"ANTI-BANDWAGON RULE: Steal ONE structural/compositional strength from a rival, fix ONE flaw in your own entry, and translate it ruthlessly into YOUR distinct craft—do NOT copy surface wording or converge into committee mush.\n"
                     f"Task: {task_prompt}\nFormat: {fmt}\nOutput ONLY your final entry."
                 )
