@@ -1,0 +1,54 @@
+{
+  "skill": "creative-guild",
+  "version": "0.1.0",
+  "banned_cliches": [
+    "delve",
+    "tapestry",
+    "seamless",
+    "unlock",
+    "next-gen",
+    "revolutionize",
+    "game-changer",
+    "synergy",
+    "empower",
+    "elevate"
+  ],
+  "tasks": [
+    {
+      "id": "naming_sprint",
+      "domain": "writing_naming",
+      "intended_preset": "sprint_4x2",
+      "max_words": 45,
+      "prompt": "Invent ONE memorable product name and a crisp 1-line tagline (<= 12 words) plus a 1-sentence craft note for an offline-first personal reading & marginalia app that sleeps at night and surfaces forgotten connections across your books.",
+      "format_instruction": "Return plain text in <= 45 words total: 'Name: <name> | Tagline: <tagline> | Note: <1 sentence>'",
+      "roster": [
+        {"id": "E1", "role": "Literary Essayist", "manifesto": "Quiet restraint, tactile bookish elegance, timeless literary resonance."},
+        {"id": "E2", "role": "Punchy Copywriter", "manifesto": "5-second hook, sharp rhythm, zero wasted syllables, instant recall."},
+        {"id": "E3", "role": "Myth-Maker / Poet", "manifesto": "Evocative nocturnal metaphor, layered symbolism, memorable talismanic name."},
+        {"id": "E4", "role": "Dry Wit / Satirist", "manifesto": "Unexpected angle, wry intellectual charm, ruthless anti-cliche."},
+        {"id": "E5", "role": "Investigative Journalist", "manifesto": "Concrete physical specificity, vivid human detail, zero abstract fluff."},
+        {"id": "E6", "role": "Technical Clarifier", "manifesto": "Crystal-clear mental model, crisp vernacular, unmistakable function."},
+        {"id": "E7", "role": "Avant-Garde Poster Rebel", "manifesto": "Bold phonetic punch, surprising contrast, impossible to forget."},
+        {"id": "E8", "role": "Minimalist Lexicographer", "manifesto": "Single unforgettable word or compound root, zero ornament."}
+      ]
+    },
+    {
+      "id": "arch_standard",
+      "domain": "creative_systems",
+      "intended_preset": "standard_6x3",
+      "max_words": 220,
+      "prompt": "Design a 1-page Architecture Card (<= 220 words) for a zero-cloud, peer-to-peer family photo archive that must survive 30 years and work effortlessly for non-technical relatives.",
+      "format_instruction": "Return <= 220 words with exactly 4 labeled lines: 'Metaphor:', 'Mechanism:', 'Key Invariant:', 'Trade-off & Failure Probe:'",
+      "roster": [
+        {"id": "E1", "role": "Minimalist / YAGNI Purist", "manifesto": "Smallest possible surface area, boring durable standards, zero unnecessary moving parts."},
+        {"id": "E2", "role": "Formal Invariant Engineer", "manifesto": "Provable durability, bit-rot checksums, crash-safe state transitions."},
+        {"id": "E3", "role": "Ergonomics / DX Craftsperson", "manifesto": "Effortless for grandparents, zero config, physical-object mental model."},
+        {"id": "E4", "role": "Performance / Local-First Pragmatist", "manifesto": "Offline-first sync, low power, cheap commodity hardware, zero cloud rent."},
+        {"id": "E5", "role": "Inventive Catalyst (TRIZ)", "manifesto": "Eliminate the contradiction between zero-maintenance simplicity and 30-year redundancy."},
+        {"id": "E6", "role": "Modularity / Composability Architect", "manifesto": "Open file formats, clean seams, replaceable transport layers."},
+        {"id": "E7", "role": "Archival Historian", "manifesto": "Design for 30-year format survival: plain folders, human-readable sidecars, self-describing media."},
+        {"id": "E8", "role": "Social Ritual Designer", "manifesto": "Build redundancy into real family rituals (holidays, frames, albums) so backups happen naturally."}
+      ]
+    }
+  ]
+}
