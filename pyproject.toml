@@ -1,0 +1,13 @@
+[project]
+name = "creative-guild"
+version = "0.1.0"
+description = "Reusable Guild of Competitive Experts creative skill and deterministic helper scripts"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["skill/scripts"]
